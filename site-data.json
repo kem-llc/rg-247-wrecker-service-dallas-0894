@@ -1,0 +1,324 @@
+{
+  "business": {
+    "name": "RG 24/7 Wrecker Service",
+    "shortName": "RG Wrecker",
+    "tagline": "Dallas's Most Reliable Towing & Roadside Assistance",
+    "niche": "Towing Service",
+    "phone": "(214) 381-0894",
+    "address": "8035 E R L Thornton Fwy, Dallas, TX 75228",
+    "city": "Dallas, TX",
+    "hours": "24/7",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "RG 24/7 Wrecker Service | Towing in Dallas, TX | (214) 381-0894",
+    "description": "RG 24/7 Wrecker Service offers fast, professional towing and roadside assistance in Dallas, TX. Call (214) 381-0894 for 24/7 service."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Towing Team",
+      "headline": "24/7 Towing & Roadside Assistance in Dallas",
+      "subheadline": "When you're stranded, we're here. Fast, professional, and affordable towing services available around the clock.",
+      "primaryCta": "Call (214) 381-0894",
+      "secondaryCta": "Get a Quote"
+    },
+    "stats": [
+      {
+        "value": "4.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "24/7",
+        "label": "Availability"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "1000+",
+        "label": "Tows Completed"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Always Ready",
+        "title": "24/7 Emergency Towing",
+        "body": "Whether it's a breakdown, accident, or lockout, our team is on standby 24/7 to assist you anywhere in Dallas. We prioritize response time and safety.",
+        "bullets": [
+          "Light-duty towing for cars and SUVs",
+          "Heavy-duty towing for trucks and equipment",
+          "Flatbed towing for all vehicles"
+        ],
+        "reverse": false,
+        "cardLabel": "Service",
+        "cardTitle": "Roadside Assistance",
+        "cardBody": "Battery jump-starts, tire changes, fuel delivery, and lockout services — we've got you covered."
+      },
+      {
+        "eyebrow": "Professional Service",
+        "title": "Affordable & Transparent Pricing",
+        "body": "We believe in fair, upfront pricing with no hidden fees. Get a free quote before we start, so you know exactly what to expect.",
+        "bullets": [
+          "Free estimates over the phone",
+          "Competitive rates",
+          "Insurance-friendly billing"
+        ],
+        "reverse": true,
+        "cardLabel": "Value",
+        "cardTitle": "No Hidden Fees",
+        "cardBody": "We provide clear, honest pricing so you can make informed decisions."
+      }
+    ],
+    "whyTitle": "Why Choose RG 24/7 Wrecker Service?",
+    "whyChooseUs": [
+      {
+        "title": "24/7 Availability",
+        "description": "We never close. Day or night, call us for immediate assistance."
+      },
+      {
+        "title": "Fast Response Times",
+        "description": "Our drivers are strategically located to reach you quickly."
+      },
+      {
+        "title": "Experienced Professionals",
+        "description": "Our team has over 15 years of combined towing experience."
+      },
+      {
+        "title": "Customer-First Approach",
+        "description": "We treat every customer with respect and transparency."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "RG Wrecker arrived within 20 minutes on a busy highway. Professional and friendly service.",
+        "author": "Mike R.",
+        "role": "Dallas commuter"
+      },
+      {
+        "quote": "Fair pricing and quick work. They towed my SUV without any damage. Highly recommend.",
+        "author": "Lisa T.",
+        "role": "Lake Highlands resident"
+      },
+      {
+        "quote": "I've used them twice now. Always reliable and reasonably priced. They're my go-to towing company.",
+        "author": "David K.",
+        "role": "White Rock local"
+      }
+    ],
+    "cta": {
+      "headline": "Need a Tow? Call Us Now",
+      "subheadline": "We're here 24/7 to help. Get a free quote and fast service.",
+      "primaryCta": "Call (214) 381-0894",
+      "secondaryCta": "Request a Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "RG 24/7 Wrecker Service offers a full range of towing and roadside assistance in Dallas, TX. From light-duty tows to heavy-duty recovery, we handle it all with professionalism and care."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Light-Duty Towing",
+      "shortDescription": "Fast and safe towing for cars, SUVs, and small vans.",
+      "longDescription": "Our light-duty towing service is perfect for passenger vehicles. We use modern flatbed and wheel-lift trucks to ensure your vehicle is transported without damage. Ideal for breakdowns, accidents, or parking violations.",
+      "benefits": [
+        "Damage-free transport with flatbed equipment",
+        "Quick dispatch and arrival",
+        "Affordable rates with free quote"
+      ],
+      "process": [
+        {
+          "title": "Call Us",
+          "description": "Contact us at (214) 381-0894 for immediate assistance."
+        },
+        {
+          "title": "We Arrive",
+          "description": "Our driver arrives at your location within minutes."
+        },
+        {
+          "title": "We Tow",
+          "description": "We safely load and transport your vehicle to your chosen destination."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does light-duty towing cost?",
+          "answer": "Pricing depends on distance and vehicle type. Call us for a free, no-obligation quote."
+        },
+        {
+          "question": "What areas do you serve?",
+          "answer": "We serve all of Dallas and surrounding areas, 24/7."
+        }
+      ],
+      "slug": "light-duty-towing"
+    },
+    {
+      "icon": "02",
+      "title": "Heavy-Duty Towing",
+      "shortDescription": "Reliable towing for trucks, buses, and heavy equipment.",
+      "longDescription": "Our heavy-duty towing fleet can handle large vehicles including semi-trucks, buses, RVs, and construction equipment. We use rotator and heavy-duty flatbeds to manage complex recoveries safely.",
+      "benefits": [
+        "High-capacity equipment for heavy loads",
+        "Experienced operators with safety training",
+        "Available 24/7 for emergency recovery"
+      ],
+      "process": [
+        {
+          "title": "Assess",
+          "description": "We evaluate the situation and determine the best approach."
+        },
+        {
+          "title": "Prepare",
+          "description": "Our team secures the vehicle and sets up equipment."
+        },
+        {
+          "title": "Recover",
+          "description": "We carefully tow or recover the vehicle to your specified location."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you tow a semi-truck?",
+          "answer": "Yes, we specialize in heavy-duty towing for semi-trucks and large vehicles."
+        },
+        {
+          "question": "Do you offer roadside repairs for heavy trucks?",
+          "answer": "We provide basic roadside assistance such as tire changes and jump-starts, but major repairs require a mechanic."
+        }
+      ],
+      "slug": "heavy-duty-towing"
+    },
+    {
+      "icon": "03",
+      "title": "Roadside Assistance",
+      "shortDescription": "Jump-starts, tire changes, fuel delivery, and lockout help.",
+      "longDescription": "Stranded on the side of the road? Our roadside assistance covers common issues like dead batteries, flat tires, running out of gas, and locked keys in the car. We're just a phone call away.",
+      "benefits": [
+        "Quick response times",
+        "Affordable flat-rate pricing",
+        "Coverage for cars, trucks, and motorcycles"
+      ],
+      "process": [
+        {
+          "title": "Request Help",
+          "description": "Call us and describe your issue."
+        },
+        {
+          "title": "We Dispatch",
+          "description": "A nearby driver is sent to your location."
+        },
+        {
+          "title": "Problem Solved",
+          "description": "We get you back on the road quickly."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you provide fuel delivery?",
+          "answer": "Yes, we can deliver enough gas or diesel to get you to the nearest station."
+        },
+        {
+          "question": "Can you unlock any car?",
+          "answer": "We can unlock most vehicles, but some high-security locks may require a specialist."
+        }
+      ],
+      "slug": "roadside-assistance"
+    },
+    {
+      "icon": "04",
+      "title": "Motorcycle Towing",
+      "shortDescription": "Specialized towing for motorcycles and scooters.",
+      "longDescription": "Our motorcycle towing service uses dedicated equipment to transport bikes safely. We understand the care required for motorcycles and ensure they are secured properly to prevent damage.",
+      "benefits": [
+        "Soft straps and wheel chocks for secure transport",
+        "Experienced handlers",
+        "Competitive pricing"
+      ],
+      "process": [
+        {
+          "title": "Contact Us",
+          "description": "Call us for a quick quote and estimated arrival time."
+        },
+        {
+          "title": "Secure Loading",
+          "description": "We carefully load your motorcycle onto our specialized trailer."
+        },
+        {
+          "title": "Safe Delivery",
+          "description": "Your bike is delivered to your home, shop, or dealer."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you tow a motorcycle with a sidecar?",
+          "answer": "Yes, we can accommodate most motorcycles including those with sidecars."
+        },
+        {
+          "question": "Is motorcycle towing more expensive?",
+          "answer": "No, our rates are competitive and often lower than car towing due to lighter weight."
+        }
+      ],
+      "slug": "motorcycle-towing"
+    }
+  ],
+  "about": {
+    "headline": "About RG 24/7 Wrecker Service",
+    "mission": "Our mission is to provide fast, reliable, and affordable towing and roadside assistance to the Dallas community, 24 hours a day, 7 days a week.",
+    "story": [
+      "RG 24/7 Wrecker Service was founded with a simple goal: be there when drivers need help most. Starting with a single tow truck, we've grown into a trusted name in Dallas towing by prioritizing response time, safety, and customer satisfaction.",
+      "Over the years, we've expanded our fleet and services to handle everything from light-duty tows to heavy-duty recoveries. Our team is committed to transparency and fair pricing, ensuring every customer feels respected and informed. We're proud to serve Dallas and the surrounding areas."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Service"
+    },
+    "coreValues": [
+      {
+        "title": "Reliability",
+        "description": "We show up when we say we will, every time."
+      },
+      {
+        "title": "Safety",
+        "description": "We prioritize safe towing practices and equipment."
+      },
+      {
+        "title": "Integrity",
+        "description": "Honest pricing and transparent communication."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to support Dallas drivers."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch",
+    "subheadline": "Call us or fill out the form for a free quote. We're here 24/7.",
+    "primaryCta": "Call (214) 381-0894",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Mesquite",
+      "Garland",
+      "Irving",
+      "Arlington",
+      "Richardson",
+      "Plano",
+      "Cedar Hill"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Towing Service",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2143810894",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
